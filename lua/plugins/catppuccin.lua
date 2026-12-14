@@ -1,3 +1,10 @@
 return {
-  "rmehri01/onenord.nvim",
+  "catppuccin/nvim",
+  opts = {
+    flavour = "frappe",
+    styles = {
+      comments = { "italic" },
+      keywords = { "italic" },
+    },
+  },
 }

@@ -19,7 +19,6 @@ return {
         "debugpy",
 
         -- install any other package
-        "tree-sitter-cli",
 
         "codelldb",
         "cpptools",
